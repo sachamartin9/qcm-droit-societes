@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1f2a44">
+<title>QCM — Droit général des sociétés</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='88'>⚖️</text></svg>">
+<style>
+:root{--bg:#f6f4ef;--card:#fff;--ink:#1d2230;--mut:#6b7080;--line:#e3e0d8;--pri:#1f2a44;--acc:#8c2f39;--ok:#1e7a4c;--okb:#e5f4ec;--ko:#b3261e;--kob:#fbe9e7;--pa:#a86b00;--pab:#fdf3dc;--r:14px}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+header{position:sticky;top:0;z-index:10;background:var(--pri);color:#fff;padding:10px 16px 0;padding-top:max(10px,env(safe-area-inset-top))}
+.brand{font:600 17px/1.2 Georgia,"Times New Roman",serif;letter-spacing:.2px}
+.brand small{font:500 12px system-ui;opacity:.7;margin-left:6px}
+nav{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin-top:8px}
+nav::-webkit-scrollbar{display:none}
+nav button{flex:0 0 auto;background:none;border:0;color:#c9cede;font:500 14px system-ui;padding:9px 10px 11px;border-bottom:3px solid transparent;cursor:pointer}
+nav button.on{color:#fff;border-bottom-color:#e8b4b8}
+.badge{display:inline-block;min-width:18px;padding:0 5px;margin-left:4px;border-radius:9px;background:var(--acc);color:#fff;font-size:11px;line-height:18px;text-align:center}
+main{max-width:760px;margin:0 auto;padding:18px 14px 60px}
+h1{font:600 22px/1.25 Georgia,serif;margin:4px 0 6px}
+h2{font:600 17px/1.3 Georgia,serif;margin:22px 0 10px}
+p{margin:6px 0}
+.mut{color:var(--mut)}.sm{font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:16px;margin:12px 0}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px}
+.kpi b{display:block;font:600 24px/1.1 Georgia,serif}
+.kpi span{font-size:13px;color:var(--mut)}
+.btn{appearance:none;border:1px solid var(--pri);background:var(--pri);color:#fff;font:600 15px system-ui;padding:12px 18px;border-radius:11px;cursor:pointer;min-height:46px}
+.btn.alt{background:#fff;color:var(--pri)}
+.btn.ghost{background:none;border-color:var(--line);color:var(--ink);font-weight:500}
+.btn.warn{background:#fff;color:var(--ko);border-color:#e4b8b4}
+.btn:disabled{opacity:.45;cursor:default}
+.btn.wide{width:100%}
+select{font:15px system-ui;padding:10px;border-radius:10px;border:1px solid var(--line);background:#fff;max-width:100%}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;color:var(--mut);margin-bottom:8px}
+.bar{height:6px;background:var(--line);border-radius:6px;overflow:hidden}
+.bar i{display:block;height:100%;background:var(--pri);border-radius:6px}
+.chip{display:inline-block;font-size:12px;padding:2px 9px;border-radius:20px;background:#ecebe6;color:#444}
+.hint{display:inline-block;font-size:13px;font-weight:600;color:var(--acc);background:#f6e7e8;padding:3px 10px;border-radius:20px;margin-top:8px}
+.qtext{font:500 18px/1.45 Georgia,serif;margin:10px 0 14px}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;margin:8px 0;font:15.5px/1.45 system-ui;color:var(--ink);cursor:pointer}
+.opt .l{flex:0 0 28px;height:28px;border-radius:8px;border:1.5px solid #c8c5bc;display:grid;place-items:center;font-weight:700;font-size:13px;color:var(--mut)}
+.opt.sel{border-color:var(--pri);background:#eef0f6}
+.opt.sel .l{background:var(--pri);border-color:var(--pri);color:#fff}
+.opt.good{border-color:var(--ok);background:var(--okb)}.opt.good .l{background:var(--ok);border-color:var(--ok);color:#fff}
+.opt.bad{border-color:var(--ko);background:var(--kob)}.opt.bad .l{background:var(--ko);border-color:var(--ko);color:#fff}
+.opt.miss{border-color:var(--ok);border-style:dashed}.opt.miss .l{border-color:var(--ok);color:var(--ok)}
+.opt[disabled]{cursor:default}
+.x{display:block;font-size:14px;color:#3c4150;margin-top:4px}
+.tag{font-size:12px;font-weight:700;margin-left:6px}
+.good .tag{color:var(--ok)}.bad .tag{color:var(--ko)}.miss .tag{color:var(--ok)}
+.verdict{border-radius:12px;padding:12px 14px;font-weight:600;margin:12px 0}
+.v1{background:var(--okb);color:var(--ok)}.v2{background:var(--pab);color:var(--pa)}.v3{background:var(--kob);color:var(--ko)}.v0{background:#eee;color:#555}
+.src{font-size:13.5px;color:var(--mut);border-left:3px solid var(--line);padding:4px 0 4px 10px;margin-top:12px}
+.src q{font-style:italic;color:#4a4f5c}
+.actions{position:sticky;bottom:0;background:linear-gradient(transparent,var(--bg) 30%);padding:16px 0 max(8px,env(safe-area-inset-bottom));display:flex;gap:10px}
+.actions .btn{flex:1}
+.chrow{margin:10px 0}
+.chrow .row{justify-content:space-between;font-size:14px;margin-bottom:4px}
+table{width:100%;border-collapse:collapse;font-size:14px}
+td,th{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line)}
+th{color:var(--mut);font-weight:500;font-size:13px}
+details{border:1px solid var(--line);border-radius:12px;background:#fff;margin:8px 0}
+summary{cursor:pointer;padding:12px 14px;font-size:15px;list-style:none}
+summary::-webkit-details-marker{display:none}
+details[open] summary{border-bottom:1px solid var(--line)}
+details .in{padding:4px 14px 14px}
+.switch{display:flex;justify-content:space-between;align-items:center;gap:14px;cursor:pointer}
+.switch input{width:46px;height:26px;appearance:none;background:#cfccc4;border-radius:26px;position:relative;cursor:pointer;flex:0 0 auto;transition:.2s}
+.switch input:checked{background:var(--ok)}
+.switch input::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;transition:.2s}
+.switch input:checked::after{left:23px}
+.grid{display:flex;flex-wrap:wrap;gap:5px;margin:10px 0}
+.grid button{width:34px;height:34px;border-radius:8px;border:1px solid var(--line);background:#fff;font-size:12px;cursor:pointer;color:var(--ink)}
+.grid button.a{background:#dfe3ee;border-color:#b9c0d4}
+.grid button.c{outline:2px solid var(--pri)}
+#toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#222;color:#fff;padding:10px 16px;border-radius:10px;font-size:14px;opacity:0;transition:.3s;pointer-events:none;max-width:90vw;z-index:20}
+#toast.on{opacity:.95}
+.big{font:600 40px/1 Georgia,serif}
+@media (min-width:700px){main{padding-top:26px}.qtext{font-size:19px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">Droit général des sociétés <small>QCM · L3</small></div>
+  <nav id="tabs">
+    <button data-v="rev">Réviser</button>
+    <button data-v="exam">Examen</button>
+    <button data-v="err">Erreurs</button>
+    <button data-v="prog">Progrès</button>
+    <button data-v="set">Réglages</button>
+  </nav>
+</header>
+<main id="app"></main>
+<div id="toast"></div>
+<script src="questions.js"></script>
+<script>
+"use strict";
+const Q = window.QUESTIONS, BY = Object.fromEntries(Q.map(q => [q.id, q]));
+const CHS = [...new Set(Q.map(q => q.ch))];
+const KEY = "qcm-droit-societes-v1", M = 6e4, H = 36e5, D = 864e5;
+const IV = [0, 20*M, 8*H, D, 2*D, 3*D];           // délai avant retour, par niveau 0→5
+const EXAM_N = 70, LET = "ABCDE";
+const $ = s => document.querySelector(s), app = $("#app");
+const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const fmt = n => (Math.round(n * 100) / 100).toLocaleString("fr-FR");
+const pts = n => (n > 0 ? "+" : "") + fmt(n);
+
+// ---------- Mémoire ----------
+let S = load();
+function fresh() { return {v: 1, q: {}, hist: [], set: {hint: true, size: 20}, cur: null}; }
+function load() {
+  try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && s.v === 1) return Object.assign(fresh(), s); } catch (e) {}
+  return fresh();
+}
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(S)); }
+  catch (e) { toast("Sauvegarde impossible : navigation privée ou stockage plein."); }
+}
+if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
+const st = id => S.q[id] || (S.q[id] = {lv: 0, due: 0, n: 0, ok: 0, err: false, streak: 0});
+const seen = id => !!(S.q[id] && S.q[id].n);
+const lvl = id => S.q[id] ? S.q[id].lv : 0;
+const errIds = () => Object.keys(S.q).filter(id => S.q[id].err && BY[id]);
+const mastery = list => list.length ? list.reduce((s, q) => s + lvl(q.id) / 5, 0) / list.length : 0;
+const chQ = c => Q.filter(q => q.ch === c);
+
+// Barème : réponse parfaite +1 ; incomplète sans erreur = part trouvée ; au moins une case fausse −0,5 ; rien 0
+function grade(q, sel) {
+  if (!sel.length) return 0;
+  if (sel.some(i => !q.a.includes(i))) return -0.5;
+  return sel.length / q.a.length;
+}
+// Répétition espacée (boîtes de Leitner adaptées) + carnet d'erreurs
+function learn(id, sc) {
+  const s = st(id), now = Date.now();
+  s.n++; s.last = now;
+  if (sc === 1) {
+    s.ok++; s.lv = Math.min(s.lv + 1, 5);
+    if (s.err && ++s.streak >= 2) { s.err = false; s.streak = 0; }
+  } else {
+    s.lv = sc > 0 ? Math.max(s.lv - 1, 0) : 0;
+    s.err = true; s.streak = 0;
+  }
+  s.due = now + IV[s.lv];
+}
+
+// ---------- Construction des séances ----------
+function buildRev(ch) {
+  const now = Date.now(), size = S.set.size, pool = Q.filter(q => !ch || q.ch === ch);
+  const chm = Object.fromEntries(CHS.map(c => [c, mastery(chQ(c))]));
+  const due = shuffle(pool.filter(q => seen(q.id) && st(q.id).due <= now)).sort((a, b) => lvl(a.id) - lvl(b.id));
+  const nouv = shuffle(pool.filter(q => !seen(q.id))).sort((a, b) => chm[a.ch] - chm[b.ch]);
+  const cons = shuffle(pool.filter(q => seen(q.id) && lvl(q.id) >= 4 && !due.includes(q)));
+  const nCons = Math.min(Math.round(size * 0.2), cons.length);
+  let list = [...due, ...nouv].slice(0, size - nCons);
+  for (const q of cons) if (list.length < size && !list.includes(q)) list.push(q);
+  if (list.length < size) {
+    const rest = pool.filter(q => !list.includes(q)).sort((a, b) => st(a.id).due - st(b.id).due);
+    list.push(...rest.slice(0, size - list.length));
+  }
+  return shuffle(list).map(q => q.id);
+}
+function buildExam() {
+  const N = Math.min(EXAM_N, Q.length), by = CHS.map(c => shuffle(chQ(c)));
+  const exact = by.map(a => N * a.length / Q.length), quota = exact.map(Math.floor);
+  const order = exact.map((x, i) => [x - quota[i], i]).sort((a, b) => b[0] - a[0]);
+  const rest = N - quota.reduce((s, x) => s + x, 0);
+  for (let k = 0; k < rest; k++) quota[order[k][1]]++;
+  return shuffle(by.flatMap((a, i) => a.slice(0, quota[i]).map(q => q.id)));
+}
+function start(mode, ids, label) {
+  if (!ids.length) return toast("Aucune question disponible.");
+  S.cur = {mode, label, ids, i: 0, sel: [], shown: false, ans: {}, perm: {}, res: [], req: {}, t: Date.now()};
+  save(); go(mode === "exam" ? "exam" : mode === "err" ? "err" : "rev");
+}
+function askStart(fn) {
+  if (S.cur && !confirm("Une séance est en cours. L'abandonner pour en commencer une nouvelle ?")) return;
+  fn();
+}
+const permOf = id => S.cur.perm[id] || (S.cur.perm[id] = shuffle(BY[id].o.map((_, i) => i)));
+
+// ---------- Navigation ----------
+let view = "rev";
+function go(v) { view = v; render(); window.scrollTo(0, 0); }
+document.querySelectorAll("nav button").forEach(b => b.onclick = () => go(b.dataset.v));
+function render() {
+  document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b.dataset.v === view));
+  const n = errIds().length, eb = $('nav [data-v="err"]');
+  eb.innerHTML = "Erreurs" + (n ? `<span class="badge">${n}</span>` : "");
+  const c = S.cur, inMode = c && ((view === "exam" && c.mode === "exam") || (view === "rev" && c.mode === "rev") || (view === "err" && c.mode === "err"));
+  if (inMode) return c.mode === "exam" ? (c.done ? examResult() : examQ()) : (c.done ? revEnd() : revQ());
+  ({rev: homeRev, exam: homeExam, err: homeErr, prog: progress, set: settings})[view]();
+}
+function resumeCard() {
+  const c = S.cur; if (!c) return "";
+  const name = {rev: "Révision", exam: "Examen", err: "Carnet d'erreurs"}[c.mode], v = {rev: "rev", exam: "exam", err: "err"}[c.mode];
+  return `<div class="card row" style="justify-content:space-between"><div><b>${name} en cours</b><div class="sm mut">Question ${Math.min(c.i + 1, c.ids.length)} sur ${c.ids.length}</div></div><button class="btn alt" onclick="go('${v}')">Reprendre</button></div>`;
+}
+
+// ---------- Vues d'accueil ----------
+function homeRev() {
+  const now = Date.now(), due = Q.filter(q => seen(q.id) && st(q.id).due <= now).length, nouv = Q.filter(q => !seen(q.id)).length;
+  app.innerHTML = `${resumeCard()}
+  <h1>Révision intelligente</h1>
+  <p class="mut">Chaque séance mélange les questions à revoir, des questions nouvelles tirées en priorité des chapitres les moins maîtrisés, et quelques questions déjà maîtrisées pour les consolider. Les questions ratées reviennent dans la même séance.</p>
+  <div class="kpis" style="margin:14px 0">
+    <div class="kpi"><b>${due}</b><span>à revoir maintenant</span></div>
+    <div class="kpi"><b>${nouv}</b><span>jamais vues</span></div>
+    <div class="kpi"><b>${errIds().length}</b><span>dans le carnet d'erreurs</span></div>
+  </div>
+  <div class="card">
+    <label class="sm mut" for="chs">Périmètre</label><br>
+    <select id="chs" style="width:100%;margin:6px 0 14px"><option value="">Tout le cours</option>${CHS.map(c => `<option>${esc(c)}</option>`).join("")}</select>
+    <button class="btn wide" id="go">Commencer une séance de ${S.set.size} questions</button>
+  </div>
+  ${bareme()}`;
+  $("#go").onclick = () => askStart(() => { const ch = $("#chs").value; start("rev", buildRev(ch), ch || "Tout le cours"); });
+}
+function bareme() {
+  return `<details><summary><b>Barème</b> <span class="mut sm">— comment les points sont comptés</span></summary><div class="in sm">
+  <p>Chaque question vaut 1 point. Une ou plusieurs propositions peuvent être exactes.</p>
+  <p>• Toutes les bonnes réponses et aucune fausse : <b>+1</b><br>• Une partie des bonnes réponses, aucune fausse : <b>la part trouvée</b> (2 sur 3 = +0,67)<br>• Au moins une proposition fausse cochée : <b>−0,5</b><br>• Aucune case cochée : <b>0</b></p>
+  <p class="mut">Dans le doute, mieux vaut ne cocher que ce dont on est sûr.</p></div></details>`;
+}
+function homeExam() {
+  const ex = S.hist.filter(h => h.mode === "exam");
+  app.innerHTML = `${resumeCard()}
+  <h1>Examen blanc</h1>
+  <p class="mut">${Math.min(EXAM_N, Q.length)} questions tirées au hasard dans tout le cours, réparties entre les chapitres. Aucune correction pendant l'épreuve : la note et la correction complète s'affichent à la fin. Vous pouvez revenir sur vos réponses avant de terminer.</p>
+  <div class="card"><button class="btn wide" id="go">Lancer un examen de ${Math.min(EXAM_N, Q.length)} questions</button></div>
+  ${ex.length ? `<h2>Derniers examens</h2><div class="card">${histTable(ex.slice(-5).reverse())}</div>` : ""}
+  ${bareme()}`;
+  $("#go").onclick = () => askStart(() => start("exam", buildExam(), "Examen blanc"));
+}
+function homeErr() {
+  const ids = errIds();
+  const groups = CHS.map(c => [c, ids.filter(id => BY[id].ch === c)]).filter(g => g[1].length);
+  app.innerHTML = `${resumeCard()}
+  <h1>Carnet d'erreurs</h1>
+  <p class="mut">Toute question ratée ou incomplète y est ajoutée automatiquement. Elle en sort après deux réussites parfaites d'affilée.</p>
+  ${ids.length ? `<div class="card"><button class="btn wide" id="go">Refaire mes ${ids.length} erreur${ids.length > 1 ? "s" : ""}</button></div>
+  ${groups.map(([c, l]) => `<h2>${esc(c)} <span class="chip">${l.length}</span></h2>${l.map(id => errItem(id)).join("")}`).join("")}`
+  : `<div class="card"><p><b>Aucune erreur pour l'instant.</b></p><p class="mut sm">Les questions ratées apparaîtront ici.</p></div>`}`;
+  if (ids.length) $("#go").onclick = () => askStart(() => start("err", shuffle(ids), "Carnet d'erreurs"));
+}
+function errItem(id) {
+  const q = BY[id], s = st(id);
+  return `<details><summary>${esc(q.q)}<div class="sm mut" style="margin-top:4px">${esc(q.n)} · ${s.streak ? "1 réussite sur 2" : "à retravailler"}</div></summary><div class="in">${correction(q, null, q.o.map((_, i) => i))}</div></details>`;
+}
+
+// ---------- Question (révision / erreurs) ----------
+function qHeader(c, q) {
+  const pct = c.i / c.ids.length * 100;
+  return `<div class="top"><span>Question ${c.i + 1} / ${c.ids.length}</span><span class="chip">${esc(q.ch)}</span></div>
+  <div class="bar"><i style="width:${pct}%"></i></div>
+  <div class="qtext">${esc(q.q)}</div>
+  ${S.set.hint && q.a.length > 1 ? `<div class="hint">Plusieurs réponses sont possibles</div>` : ""}`;
+}
+function optBtns(q, perm, sel, shown) {
+  return perm.map((oi, k) => {
+    let cls = "", tag = "";
+    const isSel = sel.includes(oi), ok = q.a.includes(oi);
+    if (shown) {
+      if (isSel && ok) { cls = "good"; tag = "Bonne réponse"; }
+      else if (isSel && !ok) { cls = "bad"; tag = "Fausse"; }
+      else if (ok) { cls = "miss"; tag = "Bonne réponse oubliée"; }
+    } else if (isSel) cls = "sel";
+    return `<button class="opt ${cls}" data-o="${oi}" ${shown ? "disabled" : ""} aria-pressed="${isSel}"><span class="l">${LET[k]}</span><span>${esc(q.o[oi])}${shown && tag ? `<span class="tag">${tag}</span>` : ""}${shown ? `<span class="x">${esc(q.x[oi])}</span>` : ""}</span></button>`;
+  }).join("");
+}
+function srcLine(q) {
+  return `<div class="src">Source : ${q.src === "intro" ? "Introduction" : q.src === "partie 1" ? "Partie 1" : "Partie 2"}, p. ${q.p} — <q>${esc(q.c)}</q></div>`;
+}
+function verdict(sc) {
+  if (sc === 1) return `<div class="verdict v1">Parfait · +1 point</div>`;
+  if (sc > 0) return `<div class="verdict v2">Incomplet · ${pts(sc)} point</div>`;
+  if (sc < 0) return `<div class="verdict v3">Au moins une proposition fausse · −0,5 point</div>`;
+  return `<div class="verdict v0">Sans réponse · 0 point</div>`;
+}
+function correction(q, sel, perm) {
+  return optBtns(q, perm, sel || q.a, true) + srcLine(q);
+}
+function revQ() {
+  const c = S.cur, id = c.ids[c.i], q = BY[id], perm = permOf(id);
+  const sc = c.shown ? grade(q, c.sel) : null;
+  app.innerHTML = `${qHeader(c, q)}<div id="opts">${optBtns(q, perm, c.sel, c.shown)}</div>
+  ${c.shown ? verdict(sc) + srcLine(q) : ""}
+  <div class="actions">${c.shown
+    ? `<button class="btn" id="next">${c.i + 1 < c.ids.length ? "Question suivante" : "Voir le bilan"}</button>`
+    : `<button class="btn ghost" id="quit">Arrêter</button><button class="btn" id="val">Valider</button>`}</div>`;
+  bindOpts(() => revQ());
+  if (c.shown) $("#next").onclick = () => { c.i++; c.sel = []; c.shown = false; if (c.i >= c.ids.length) finishRev(); save(); render(); window.scrollTo(0, 0); };
+  else {
+    $("#val").onclick = () => {
+      const s = grade(q, c.sel); learn(id, s); c.res.push({id, sc: s}); c.shown = true;
+      if (s < 1 && (c.req[id] || 0) < 2) { c.req[id] = (c.req[id] || 0) + 1; c.ids.splice(Math.min(c.i + 5, c.ids.length), 0, id); }
+      save(); revQ();
+    };
+    $("#quit").onclick = () => { if (c.res.length) finishRev(); else S.cur = null; save(); render(); };
+  }
+}
+function bindOpts(rerender) {
+  document.querySelectorAll("#opts .opt:not([disabled])").forEach(b => b.onclick = () => {
+    const c = S.cur, o = +b.dataset.o;
+    c.sel = c.sel.includes(o) ? c.sel.filter(x => x !== o) : [...c.sel, o];
+    save(); rerender();
+  });
+}
+function finishRev() {
+  const c = S.cur; c.done = true; c.i = c.ids.length;
+  const tot = c.res.reduce((s, r) => s + r.sc, 0);
+  S.hist.push({mode: c.mode, d: Date.now(), n: c.res.length, pts: tot, good: c.res.filter(r => r.sc === 1).length});
+}
+function revEnd() {
+  const c = S.cur, n = c.res.length, good = c.res.filter(r => r.sc === 1).length, tot = c.res.reduce((s, r) => s + r.sc, 0);
+  const miss = [...new Set(c.res.filter(r => r.sc < 1).map(r => r.id))];
+  app.innerHTML = `<h1>Bilan de la séance</h1>
+  <div class="kpis"><div class="kpi"><b>${good}/${n}</b><span>réponses parfaites</span></div><div class="kpi"><b>${pts(tot)}</b><span>points</span></div><div class="kpi"><b>${errIds().length}</b><span>dans le carnet</span></div></div>
+  ${miss.length ? `<h2>À retravailler</h2>${miss.map(id => errItem(id)).join("")}` : `<div class="card"><b>Séance parfaite.</b></div>`}
+  <div class="actions"><button class="btn" id="ok">Terminer</button></div>`;
+  $("#ok").onclick = () => { const v = c.mode === "err" ? "err" : "rev"; S.cur = null; save(); go(v); };
+}
+
+// ---------- Examen ----------
+function examQ() {
+  const c = S.cur, id = c.ids[c.i], q = BY[id], perm = permOf(id);
+  c.sel = c.ans[id] || [];
+  const answered = Object.keys(c.ans).filter(k => c.ans[k].length).length;
+  app.innerHTML = `${qHeader(c, q)}<div id="opts">${optBtns(q, perm, c.sel, false)}</div>
+  <div class="actions"><button class="btn ghost" id="prev" ${c.i ? "" : "disabled"}>Précédente</button>${c.i + 1 < c.ids.length ? `<button class="btn" id="next">Suivante</button>` : `<button class="btn" id="end">Terminer</button>`}</div>
+  <details style="margin-top:6px"><summary class="sm">Vue d'ensemble · ${answered}/${c.ids.length} répondues</summary><div class="in"><div class="grid">${c.ids.map((x, k) => `<button data-k="${k}" class="${(c.ans[x] || []).length ? "a" : ""} ${k === c.i ? "c" : ""}">${k + 1}</button>`).join("")}</div>
+  <button class="btn warn wide" id="end2">Terminer l'examen maintenant</button></div></details>`;
+  bindOpts(() => { c.ans[id] = c.sel; save(); examQ(); });
+  const mv = k => { c.i = k; save(); examQ(); window.scrollTo(0, 0); };
+  $("#prev").onclick = () => mv(c.i - 1);
+  if ($("#next")) $("#next").onclick = () => mv(c.i + 1);
+  const end = () => {
+    const left = c.ids.length - Object.keys(c.ans).filter(k => c.ans[k].length).length;
+    if (confirm(left ? `${left} question(s) sans réponse (0 point). Terminer l'examen ?` : "Terminer l'examen ?")) finishExam();
+  };
+  if ($("#end")) $("#end").onclick = end;
+  $("#end2").onclick = end;
+  document.querySelectorAll(".grid button").forEach(b => b.onclick = () => mv(+b.dataset.k));
+}
+function finishExam() {
+  const c = S.cur;
+  // une question laissée vide n'alimente ni la mémoire ni le carnet (examen éventuellement arrêté avant la fin)
+  c.res = c.ids.map(id => { const a = c.ans[id] || [], sc = grade(BY[id], a); if (a.length) learn(id, sc); return {id, sc}; });
+  const tot = c.res.reduce((s, r) => s + r.sc, 0);
+  c.note = tot / c.ids.length * 20; c.done = true;
+  S.hist.push({mode: "exam", d: Date.now(), n: c.ids.length, pts: tot, note: c.note, good: c.res.filter(r => r.sc === 1).length});
+  save(); render(); window.scrollTo(0, 0);
+}
+function examResult() {
+  const c = S.cur, n = c.ids.length, tot = c.res.reduce((s, r) => s + r.sc, 0);
+  const cnt = k => c.res.filter(r => k(r.sc)).length;
+  const byCh = CHS.map(ch => { const r = c.res.filter(x => BY[x.id].ch === ch); return [ch, r.length, r.reduce((s, x) => s + x.sc, 0)]; }).filter(x => x[1]);
+  app.innerHTML = `<h1>Résultat de l'examen</h1>
+  <div class="card" style="text-align:center"><div class="big">${fmt(Math.max(0, c.note))} / 20</div><div class="mut sm" style="margin-top:6px">${pts(tot)} points sur ${n}</div></div>
+  <div class="kpis"><div class="kpi"><b>${cnt(s => s === 1)}</b><span>parfaites</span></div><div class="kpi"><b>${cnt(s => s > 0 && s < 1)}</b><span>incomplètes</span></div><div class="kpi"><b>${cnt(s => s < 0)}</b><span>avec erreur (−0,5)</span></div><div class="kpi"><b>${cnt(s => s === 0)}</b><span>sans réponse</span></div></div>
+  <h2>Par chapitre</h2><div class="card">${byCh.map(([ch, k, p]) => `<div class="chrow"><div class="row"><span>${esc(ch)}</span><span class="mut">${pts(p)} / ${k}</span></div><div class="bar"><i style="width:${Math.max(0, p / k * 100)}%"></i></div></div>`).join("")}</div>
+  <h2>Correction</h2>
+  ${c.res.map((r, k) => { const q = BY[r.id]; return `<details><summary><b>${k + 1}.</b> ${esc(q.q)}<div class="sm" style="margin-top:4px">${r.sc === 1 ? '<span style="color:var(--ok)">+1</span>' : r.sc > 0 ? `<span style="color:var(--pa)">${pts(r.sc)}</span>` : r.sc < 0 ? '<span style="color:var(--ko)">−0,5</span>' : '<span class="mut">0 (sans réponse)</span>'}</div></summary><div class="in">${correction(q, c.ans[r.id] || [], permOf(r.id))}</div></details>`; }).join("")}
+  <div class="actions"><button class="btn" id="ok">Terminer</button></div>`;
+  $("#ok").onclick = () => { S.cur = null; save(); go("exam"); };
+}
+
+// ---------- Progrès ----------
+function histTable(rows) {
+  return `<table><tr><th>Date</th><th>Note</th><th>Points</th></tr>${rows.map(h => `<tr><td>${new Date(h.d).toLocaleDateString("fr-FR", {day: "numeric", month: "short", hour: "2-digit", minute: "2-digit"})}</td><td><b>${fmt(Math.max(0, h.note))}/20</b></td><td class="mut">${pts(h.pts)} / ${h.n}</td></tr>`).join("")}</table>`;
+}
+function progress() {
+  const vus = Q.filter(q => seen(q.id)).length, maitr = Q.filter(q => lvl(q.id) >= 4).length;
+  const ex = S.hist.filter(h => h.mode === "exam"), sess = S.hist.length;
+  const weak = Q.filter(q => seen(q.id)).map(q => ({q, s: st(q.id)})).sort((a, b) => a.s.lv - b.s.lv || (a.s.ok / a.s.n) - (b.s.ok / b.s.n)).slice(0, 8).filter(w => w.s.lv < 4);
+  app.innerHTML = `<h1>Progression</h1>
+  <div class="kpis"><div class="kpi"><b>${vus}/${Q.length}</b><span>questions vues</span></div><div class="kpi"><b>${maitr}</b><span>maîtrisées</span></div><div class="kpi"><b>${errIds().length}</b><span>dans le carnet</span></div><div class="kpi"><b>${sess}</b><span>séances terminées</span></div></div>
+  <h2>Maîtrise par chapitre</h2>
+  <div class="card">${CHS.map(c => { const l = chQ(c), m = mastery(l), v = l.filter(q => seen(q.id)).length; return `<div class="chrow"><div class="row"><span>${esc(c)}</span><span class="mut">${Math.round(m * 100)} % · ${v}/${l.length} vues</span></div><div class="bar"><i style="width:${m * 100}%"></i></div></div>`; }).join("")}
+  <p class="sm mut" style="margin-top:12px">La maîtrise monte à chaque bonne réponse espacée dans le temps et redescend à chaque erreur.</p></div>
+  ${weak.length ? `<h2>Notions les plus fragiles</h2><div class="card">${weak.map(w => `<div class="row" style="justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line)"><span>${esc(w.q.n)}<br><span class="sm mut">${esc(w.q.ch)}</span></span><span class="chip">${w.s.ok}/${w.s.n} réussies</span></div>`).join("")}</div>` : ""}
+  <h2>Examens blancs</h2><div class="card">${ex.length ? histTable(ex.slice().reverse()) : '<p class="mut sm">Aucun examen terminé pour l\'instant.</p>'}</div>`;
+}
+
+// ---------- Réglages ----------
+function settings() {
+  app.innerHTML = `<h1>Réglages</h1>
+  <div class="card"><label class="switch"><span><b>Indiquer les questions à plusieurs réponses</b><br><span class="sm mut">Affiche « Plusieurs réponses sont possibles ». À désactiver pour s'entraîner sans indice.</span></span><input type="checkbox" id="hint" ${S.set.hint ? "checked" : ""}></label></div>
+  <div class="card row" style="justify-content:space-between"><span><b>Taille d'une séance de révision</b></span><select id="size">${[10, 20, 30, 40].map(n => `<option ${n === S.set.size ? "selected" : ""}>${n}</option>`).join("")}</select></div>
+  <h2>Sauvegarde</h2>
+  <div class="card"><p class="sm">La progression est enregistrée automatiquement dans ce navigateur, sur cet appareil. Pour la conserver ailleurs (changement d'appareil, nettoyage du navigateur), exportez-la de temps en temps.</p>
+  <div class="row" style="margin-top:10px"><button class="btn alt" id="exp">Exporter ma progression</button><label class="btn alt" style="display:inline-grid;place-items:center">Importer<input type="file" id="imp" accept=".json,application/json" hidden></label></div></div>
+  <div class="card"><button class="btn warn" id="rst">Réinitialiser toute la progression</button></div>
+  <p class="sm mut">${Q.length} questions · chaque correction cite le passage exact du cours et sa page.</p>`;
+  $("#hint").onchange = e => { S.set.hint = e.target.checked; save(); toast(S.set.hint ? "Indice activé" : "Indice désactivé"); };
+  $("#size").onchange = e => { S.set.size = +e.target.value; save(); toast("Séances de " + S.set.size + " questions"); };
+  $("#exp").onclick = () => {
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(S)], {type: "application/json"}));
+    a.download = "progression-qcm-societes-" + new Date().toISOString().slice(0, 10) + ".json"; a.click();
+  };
+  $("#imp").onchange = e => {
+    const f = e.target.files[0]; if (!f) return;
+    f.text().then(t => { const d = JSON.parse(t); if (!d || d.v !== 1 || !d.q) throw 0;
+      if (!confirm("Remplacer la progression actuelle par celle du fichier ?")) return;
+      S = Object.assign(fresh(), d); save(); toast("Progression importée"); render(); })
+      .catch(() => toast("Fichier invalide."));
+  };
+  $("#rst").onclick = () => { if (confirm("Effacer définitivement toute la progression, l'historique et le carnet d'erreurs ?")) { S = fresh(); save(); toast("Progression réinitialisée"); render(); } };
+}
+
+// ---------- Divers ----------
+let tt;
+function toast(m) { const t = $("#toast"); t.textContent = m; t.classList.add("on"); clearTimeout(tt); tt = setTimeout(() => t.classList.remove("on"), 2200); }
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "SELECT" || e.target.tagName === "INPUT") return;
+  const k = LET.indexOf(e.key.toUpperCase()), n = "12345".indexOf(e.key);
+  const opts = document.querySelectorAll("#opts .opt:not([disabled])");
+  if ((n >= 0 || (k >= 0 && e.key.length === 1)) && opts[n >= 0 ? n : k]) { opts[n >= 0 ? n : k].click(); e.preventDefault(); }
+  else if (e.key === "Enter") { const b = $("#val") || $("#next") || $("#ok"); if (b) { b.click(); e.preventDefault(); } }
+});
+if (S.cur) view = S.cur.mode === "exam" ? "exam" : S.cur.mode === "err" ? "err" : "rev";
+render();
+</script>
+</body>
+</html>
